@@ -65,9 +65,9 @@ class KillInterruptionHandler(AbstractInterruptionHandler):
         log.logger.info(" Program Finished ")
         # por ahora apagamos el hardware porque estamos ejecutando un solo programa
         # HARDWARE.switchOff()        afuera
-        if self.kernel.hasNext():
-            next_program = self.kernel.nextProgram()
-            self.kernel.run(next_program)
+        if self.kernel.hasNext():                      # sacando el comando que apaga la máquina dsp de que termine de correr un programa,
+            next_program = self.kernel.nextProgram()   # se pone un if para verificar que todos los programas en el batch funcionen, si llega
+            self.kernel.run(next_program)              # el caso en el que no haya más prgs, ahí recién se apaga
         #    log.logger.info(f"Loading next program: {next_program.name}")     #para que loggee en la pantalla que está haciendo...no funciona
 
         else: 
