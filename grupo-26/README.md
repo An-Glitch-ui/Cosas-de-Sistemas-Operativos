@@ -1,13 +1,8 @@
 # Grupo 26 - Sistemas Operativos
 
 
-## Integrantes:
-
-|       Nombre y Apellido       |         GitLab      |    Discord       |
-|-------------------------------|---------------------|------------------|
-|      Andrea G. Frank          |    An-Glitch-ui     |  justAn (an.cwn) |
-|                               |                     |                  |
-|                               |                     |                  |
+## Últimos TP's de SO del 2026s2 (2nd chance)
+## Del 1 al 4 (el TP5 de paginación continua no lo dieron, sólo a quienes desaprobaron algunas cosas :P)
 
 
 ----------------------------------------------------------------
